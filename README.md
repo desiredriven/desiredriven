@@ -6,7 +6,7 @@ ill hope you see me,
 </div>
 
 <div align="center">
-  <a href="https://github.com/kemonomonofriends">♡ sweetpie</a>
+  <a href="https://github.com/kemonomonofriends">sweetpie♡</a>
 
 
 <p align="center">
