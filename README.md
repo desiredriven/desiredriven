@@ -6,8 +6,8 @@ ill hope you see me,
 </div>
 
 <div align="center">
-  <a href="https://github.com/kemonomonofriends">sweetpie♡</a>
-
+  <a href="https://github.com/kemonomonofriends">dearest♡</a>
+ 
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=314hu3k4bchvrd3i3ae2lqtwyou4&redirect=true">
