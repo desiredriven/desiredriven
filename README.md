@@ -1,6 +1,13 @@
 <div align="center">
-  <a href="https://github.com/kemonomonofriends">♡ cutiepie</a>
+ill wait for you where i always wait　　
 </div>
+<div align="center">
+ill hope you see me,
+</div>
+
+<div align="center">
+  <a href="https://github.com/kemonomonofriends">♡ sweetpie</a>
+
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=314hu3k4bchvrd3i3ae2lqtwyou4&redirect=true">
