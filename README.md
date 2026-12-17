@@ -1,13 +1,10 @@
-<div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fontdiner+Swanky&size=17&duration=4000&pause=1000&color=B83E77C2&center=true&width=435&lines=don't+you+think+we+could+pretend;that+friendships+and+love+never+end%3F" alt="Typing SVG" /></a>
-</div>
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <div align="center">
-  <a href="https://github.com/kemonomonofriends/">k♡</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://desiredrive.atabook.org/">ata</a>
+   <a href="https://desiredrive.atabook.org/">新book</a>
+  &nbsp;&nbsp; 𑄝੭ &nbsp;&nbsp;
+ <a href="https://github.com/kemonomonofriends/">princess♡</a>
 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
    
@@ -18,4 +15,4 @@
 </p>
 </div>
 
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
